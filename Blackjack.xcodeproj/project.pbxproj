@@ -1,0 +1,730 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		6A47A21718BD64B800B9EA92 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A47A21618BD64B800B9EA92 /* Foundation.framework */; };
+		6A47A21918BD64B800B9EA92 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A47A21818BD64B800B9EA92 /* CoreGraphics.framework */; };
+		6A47A21B18BD64B800B9EA92 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A47A21A18BD64B800B9EA92 /* UIKit.framework */; };
+		6A47A22118BD64B800B9EA92 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 6A47A21F18BD64B800B9EA92 /* InfoPlist.strings */; };
+		6A47A22318BD64B800B9EA92 /* main.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A47A22218BD64B800B9EA92 /* main.m */; };
+		6A47A22718BD64B800B9EA92 /* AppDelegate.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A47A22618BD64B800B9EA92 /* AppDelegate.m */; };
+		6A47A22A18BD64B800B9EA92 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 6A47A22818BD64B800B9EA92 /* Main.storyboard */; };
+		6A47A22D18BD64B800B9EA92 /* ViewController.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A47A22C18BD64B800B9EA92 /* ViewController.m */; };
+		6A47A22F18BD64B800B9EA92 /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 6A47A22E18BD64B800B9EA92 /* Images.xcassets */; };
+		6A47A23618BD64B800B9EA92 /* XCTest.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A47A23518BD64B800B9EA92 /* XCTest.framework */; };
+		6A47A23718BD64B800B9EA92 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A47A21618BD64B800B9EA92 /* Foundation.framework */; };
+		6A47A23818BD64B800B9EA92 /* UIKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 6A47A21A18BD64B800B9EA92 /* UIKit.framework */; };
+		6A47A24018BD64B800B9EA92 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = 6A47A23E18BD64B800B9EA92 /* InfoPlist.strings */; };
+		6A47A24218BD64B800B9EA92 /* BlackjackTests.m in Sources */ = {isa = PBXBuildFile; fileRef = 6A47A24118BD64B800B9EA92 /* BlackjackTests.m */; };
+		6AD1801618C454B600F7EEC8 /* Card.m in Sources */ = {isa = PBXBuildFile; fileRef = 6AD1801518C454B600F7EEC8 /* Card.m */; };
+		6AD1801918C45B1800F7EEC8 /* Deck.m in Sources */ = {isa = PBXBuildFile; fileRef = 6AD1801818C45B1800F7EEC8 /* Deck.m */; };
+		6AD1801C18C45DB700F7EEC8 /* Hand.m in Sources */ = {isa = PBXBuildFile; fileRef = 6AD1801B18C45DB700F7EEC8 /* Hand.m */; };
+		6AD1801F18C45EC700F7EEC8 /* BlackjackModel.m in Sources */ = {isa = PBXBuildFile; fileRef = 6AD1801E18C45EC700F7EEC8 /* BlackjackModel.m */; };
+		6AD7940218C514460023DE45 /* closed.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793CD18C514460023DE45 /* closed.gif */; };
+		6AD7940318C514460023DE45 /* club01.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793CE18C514460023DE45 /* club01.gif */; };
+		6AD7940418C514460023DE45 /* club02.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793CF18C514460023DE45 /* club02.gif */; };
+		6AD7940518C514460023DE45 /* club03.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D018C514460023DE45 /* club03.gif */; };
+		6AD7940618C514460023DE45 /* club04.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D118C514460023DE45 /* club04.gif */; };
+		6AD7940718C514460023DE45 /* club05.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D218C514460023DE45 /* club05.gif */; };
+		6AD7940818C514460023DE45 /* club06.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D318C514460023DE45 /* club06.gif */; };
+		6AD7940918C514460023DE45 /* club07.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D418C514460023DE45 /* club07.gif */; };
+		6AD7940A18C514460023DE45 /* club08.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D518C514460023DE45 /* club08.gif */; };
+		6AD7940B18C514460023DE45 /* club09.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D618C514460023DE45 /* club09.gif */; };
+		6AD7940C18C514460023DE45 /* club10.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D718C514460023DE45 /* club10.gif */; };
+		6AD7940D18C514460023DE45 /* club11.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D818C514460023DE45 /* club11.gif */; };
+		6AD7940E18C514460023DE45 /* club12.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793D918C514460023DE45 /* club12.gif */; };
+		6AD7940F18C514460023DE45 /* club13.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793DA18C514460023DE45 /* club13.gif */; };
+		6AD7941018C514460023DE45 /* diamond01.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793DB18C514460023DE45 /* diamond01.gif */; };
+		6AD7941118C514460023DE45 /* diamond02.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793DC18C514460023DE45 /* diamond02.gif */; };
+		6AD7941218C514460023DE45 /* diamond03.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793DD18C514460023DE45 /* diamond03.gif */; };
+		6AD7941318C514460023DE45 /* diamond04.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793DE18C514460023DE45 /* diamond04.gif */; };
+		6AD7941418C514460023DE45 /* diamond05.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793DF18C514460023DE45 /* diamond05.gif */; };
+		6AD7941518C514460023DE45 /* diamond06.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E018C514460023DE45 /* diamond06.gif */; };
+		6AD7941618C514460023DE45 /* diamond07.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E118C514460023DE45 /* diamond07.gif */; };
+		6AD7941718C514460023DE45 /* diamond08.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E218C514460023DE45 /* diamond08.gif */; };
+		6AD7941818C514460023DE45 /* diamond09.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E318C514460023DE45 /* diamond09.gif */; };
+		6AD7941918C514460023DE45 /* diamond10.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E418C514460023DE45 /* diamond10.gif */; };
+		6AD7941A18C514460023DE45 /* diamond11.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E518C514460023DE45 /* diamond11.gif */; };
+		6AD7941B18C514460023DE45 /* diamond12.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E618C514460023DE45 /* diamond12.gif */; };
+		6AD7941C18C514460023DE45 /* diamond13.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E718C514460023DE45 /* diamond13.gif */; };
+		6AD7941D18C514460023DE45 /* heart01.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E818C514460023DE45 /* heart01.gif */; };
+		6AD7941E18C514460023DE45 /* heart02.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793E918C514460023DE45 /* heart02.gif */; };
+		6AD7941F18C514460023DE45 /* heart03.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793EA18C514460023DE45 /* heart03.gif */; };
+		6AD7942018C514460023DE45 /* heart04.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793EB18C514460023DE45 /* heart04.gif */; };
+		6AD7942118C514460023DE45 /* heart05.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793EC18C514460023DE45 /* heart05.gif */; };
+		6AD7942218C514460023DE45 /* heart06.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793ED18C514460023DE45 /* heart06.gif */; };
+		6AD7942318C514460023DE45 /* heart07.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793EE18C514460023DE45 /* heart07.gif */; };
+		6AD7942418C514460023DE45 /* heart08.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793EF18C514460023DE45 /* heart08.gif */; };
+		6AD7942518C514460023DE45 /* heart09.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F018C514460023DE45 /* heart09.gif */; };
+		6AD7942618C514460023DE45 /* heart10.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F118C514460023DE45 /* heart10.gif */; };
+		6AD7942718C514460023DE45 /* heart11.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F218C514460023DE45 /* heart11.gif */; };
+		6AD7942818C514460023DE45 /* heart12.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F318C514460023DE45 /* heart12.gif */; };
+		6AD7942918C514460023DE45 /* heart13.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F418C514460023DE45 /* heart13.gif */; };
+		6AD7942A18C514460023DE45 /* spade01.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F518C514460023DE45 /* spade01.gif */; };
+		6AD7942B18C514460023DE45 /* spade02.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F618C514460023DE45 /* spade02.gif */; };
+		6AD7942C18C514460023DE45 /* spade03.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F718C514460023DE45 /* spade03.gif */; };
+		6AD7942D18C514460023DE45 /* spade04.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F818C514460023DE45 /* spade04.gif */; };
+		6AD7942E18C514460023DE45 /* spade05.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793F918C514460023DE45 /* spade05.gif */; };
+		6AD7942F18C514460023DE45 /* spade06.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793FA18C514460023DE45 /* spade06.gif */; };
+		6AD7943018C514460023DE45 /* spade07.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793FB18C514460023DE45 /* spade07.gif */; };
+		6AD7943118C514460023DE45 /* spade08.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793FC18C514460023DE45 /* spade08.gif */; };
+		6AD7943218C514460023DE45 /* spade09.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793FD18C514460023DE45 /* spade09.gif */; };
+		6AD7943318C514460023DE45 /* spade10.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793FE18C514460023DE45 /* spade10.gif */; };
+		6AD7943418C514460023DE45 /* spade11.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD793FF18C514460023DE45 /* spade11.gif */; };
+		6AD7943518C514460023DE45 /* spade12.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD7940018C514460023DE45 /* spade12.gif */; };
+		6AD7943618C514460023DE45 /* spade13.gif in Resources */ = {isa = PBXBuildFile; fileRef = 6AD7940118C514460023DE45 /* spade13.gif */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		6A47A23918BD64B800B9EA92 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 6A47A20B18BD64B800B9EA92 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 6A47A21218BD64B800B9EA92;
+			remoteInfo = Blackjack;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		6A47A21318BD64B800B9EA92 /* Blackjack.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Blackjack.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A47A21618BD64B800B9EA92 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = System/Library/Frameworks/Foundation.framework; sourceTree = SDKROOT; };
+		6A47A21818BD64B800B9EA92 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		6A47A21A18BD64B800B9EA92 /* UIKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = UIKit.framework; path = System/Library/Frameworks/UIKit.framework; sourceTree = SDKROOT; };
+		6A47A21E18BD64B800B9EA92 /* Blackjack-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Blackjack-Info.plist"; sourceTree = "<group>"; };
+		6A47A22018BD64B800B9EA92 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		6A47A22218BD64B800B9EA92 /* main.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = main.m; sourceTree = "<group>"; };
+		6A47A22418BD64B800B9EA92 /* Blackjack-Prefix.pch */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Blackjack-Prefix.pch"; sourceTree = "<group>"; };
+		6A47A22518BD64B800B9EA92 /* AppDelegate.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = AppDelegate.h; sourceTree = "<group>"; };
+		6A47A22618BD64B800B9EA92 /* AppDelegate.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = AppDelegate.m; sourceTree = "<group>"; };
+		6A47A22918BD64B800B9EA92 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		6A47A22B18BD64B800B9EA92 /* ViewController.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = ViewController.h; sourceTree = "<group>"; };
+		6A47A22C18BD64B800B9EA92 /* ViewController.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = ViewController.m; sourceTree = "<group>"; };
+		6A47A22E18BD64B800B9EA92 /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Images.xcassets; sourceTree = "<group>"; };
+		6A47A23418BD64B800B9EA92 /* BlackjackTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = BlackjackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		6A47A23518BD64B800B9EA92 /* XCTest.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = XCTest.framework; path = Library/Frameworks/XCTest.framework; sourceTree = DEVELOPER_DIR; };
+		6A47A23D18BD64B800B9EA92 /* BlackjackTests-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "BlackjackTests-Info.plist"; sourceTree = "<group>"; };
+		6A47A23F18BD64B800B9EA92 /* en */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = en; path = en.lproj/InfoPlist.strings; sourceTree = "<group>"; };
+		6A47A24118BD64B800B9EA92 /* BlackjackTests.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; path = BlackjackTests.m; sourceTree = "<group>"; };
+		6AD1801418C454B600F7EEC8 /* Card.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Card.h; path = ../Card.h; sourceTree = "<group>"; };
+		6AD1801518C454B600F7EEC8 /* Card.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = Card.m; path = ../Card.m; sourceTree = "<group>"; };
+		6AD1801718C45B1800F7EEC8 /* Deck.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Deck.h; path = ../Deck.h; sourceTree = "<group>"; };
+		6AD1801818C45B1800F7EEC8 /* Deck.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = Deck.m; path = ../Deck.m; sourceTree = "<group>"; };
+		6AD1801A18C45DB700F7EEC8 /* Hand.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = Hand.h; path = ../Hand.h; sourceTree = "<group>"; };
+		6AD1801B18C45DB700F7EEC8 /* Hand.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; name = Hand.m; path = ../Hand.m; sourceTree = "<group>"; };
+		6AD1801D18C45EC700F7EEC8 /* BlackjackModel.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; path = BlackjackModel.h; sourceTree = SOURCE_ROOT; };
+		6AD1801E18C45EC700F7EEC8 /* BlackjackModel.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = BlackjackModel.m; sourceTree = SOURCE_ROOT; };
+		6AD793CD18C514460023DE45 /* closed.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = closed.gif; sourceTree = SOURCE_ROOT; };
+		6AD793CE18C514460023DE45 /* club01.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club01.gif; sourceTree = SOURCE_ROOT; };
+		6AD793CF18C514460023DE45 /* club02.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club02.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D018C514460023DE45 /* club03.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club03.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D118C514460023DE45 /* club04.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club04.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D218C514460023DE45 /* club05.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club05.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D318C514460023DE45 /* club06.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club06.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D418C514460023DE45 /* club07.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club07.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D518C514460023DE45 /* club08.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club08.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D618C514460023DE45 /* club09.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club09.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D718C514460023DE45 /* club10.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club10.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D818C514460023DE45 /* club11.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club11.gif; sourceTree = SOURCE_ROOT; };
+		6AD793D918C514460023DE45 /* club12.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club12.gif; sourceTree = SOURCE_ROOT; };
+		6AD793DA18C514460023DE45 /* club13.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = club13.gif; sourceTree = SOURCE_ROOT; };
+		6AD793DB18C514460023DE45 /* diamond01.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond01.gif; sourceTree = SOURCE_ROOT; };
+		6AD793DC18C514460023DE45 /* diamond02.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond02.gif; sourceTree = SOURCE_ROOT; };
+		6AD793DD18C514460023DE45 /* diamond03.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond03.gif; sourceTree = SOURCE_ROOT; };
+		6AD793DE18C514460023DE45 /* diamond04.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond04.gif; sourceTree = SOURCE_ROOT; };
+		6AD793DF18C514460023DE45 /* diamond05.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond05.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E018C514460023DE45 /* diamond06.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond06.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E118C514460023DE45 /* diamond07.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond07.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E218C514460023DE45 /* diamond08.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond08.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E318C514460023DE45 /* diamond09.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond09.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E418C514460023DE45 /* diamond10.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond10.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E518C514460023DE45 /* diamond11.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond11.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E618C514460023DE45 /* diamond12.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond12.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E718C514460023DE45 /* diamond13.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = diamond13.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E818C514460023DE45 /* heart01.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart01.gif; sourceTree = SOURCE_ROOT; };
+		6AD793E918C514460023DE45 /* heart02.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart02.gif; sourceTree = SOURCE_ROOT; };
+		6AD793EA18C514460023DE45 /* heart03.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart03.gif; sourceTree = SOURCE_ROOT; };
+		6AD793EB18C514460023DE45 /* heart04.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart04.gif; sourceTree = SOURCE_ROOT; };
+		6AD793EC18C514460023DE45 /* heart05.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart05.gif; sourceTree = SOURCE_ROOT; };
+		6AD793ED18C514460023DE45 /* heart06.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart06.gif; sourceTree = SOURCE_ROOT; };
+		6AD793EE18C514460023DE45 /* heart07.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart07.gif; sourceTree = SOURCE_ROOT; };
+		6AD793EF18C514460023DE45 /* heart08.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart08.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F018C514460023DE45 /* heart09.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart09.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F118C514460023DE45 /* heart10.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart10.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F218C514460023DE45 /* heart11.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart11.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F318C514460023DE45 /* heart12.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart12.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F418C514460023DE45 /* heart13.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = heart13.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F518C514460023DE45 /* spade01.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade01.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F618C514460023DE45 /* spade02.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade02.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F718C514460023DE45 /* spade03.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade03.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F818C514460023DE45 /* spade04.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade04.gif; sourceTree = SOURCE_ROOT; };
+		6AD793F918C514460023DE45 /* spade05.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade05.gif; sourceTree = SOURCE_ROOT; };
+		6AD793FA18C514460023DE45 /* spade06.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade06.gif; sourceTree = SOURCE_ROOT; };
+		6AD793FB18C514460023DE45 /* spade07.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade07.gif; sourceTree = SOURCE_ROOT; };
+		6AD793FC18C514460023DE45 /* spade08.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade08.gif; sourceTree = SOURCE_ROOT; };
+		6AD793FD18C514460023DE45 /* spade09.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade09.gif; sourceTree = SOURCE_ROOT; };
+		6AD793FE18C514460023DE45 /* spade10.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade10.gif; sourceTree = SOURCE_ROOT; };
+		6AD793FF18C514460023DE45 /* spade11.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade11.gif; sourceTree = SOURCE_ROOT; };
+		6AD7940018C514460023DE45 /* spade12.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade12.gif; sourceTree = SOURCE_ROOT; };
+		6AD7940118C514460023DE45 /* spade13.gif */ = {isa = PBXFileReference; lastKnownFileType = image.gif; path = spade13.gif; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6A47A21018BD64B800B9EA92 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A47A21918BD64B800B9EA92 /* CoreGraphics.framework in Frameworks */,
+				6A47A21B18BD64B800B9EA92 /* UIKit.framework in Frameworks */,
+				6A47A21718BD64B800B9EA92 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A47A23118BD64B800B9EA92 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A47A23618BD64B800B9EA92 /* XCTest.framework in Frameworks */,
+				6A47A23818BD64B800B9EA92 /* UIKit.framework in Frameworks */,
+				6A47A23718BD64B800B9EA92 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6A47A20A18BD64B800B9EA92 = {
+			isa = PBXGroup;
+			children = (
+				6A47A21C18BD64B800B9EA92 /* Blackjack */,
+				6A47A23B18BD64B800B9EA92 /* BlackjackTests */,
+				6A47A21518BD64B800B9EA92 /* Frameworks */,
+				6A47A21418BD64B800B9EA92 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		6A47A21418BD64B800B9EA92 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6A47A21318BD64B800B9EA92 /* Blackjack.app */,
+				6A47A23418BD64B800B9EA92 /* BlackjackTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		6A47A21518BD64B800B9EA92 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				6A47A21618BD64B800B9EA92 /* Foundation.framework */,
+				6A47A21818BD64B800B9EA92 /* CoreGraphics.framework */,
+				6A47A21A18BD64B800B9EA92 /* UIKit.framework */,
+				6A47A23518BD64B800B9EA92 /* XCTest.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		6A47A21C18BD64B800B9EA92 /* Blackjack */ = {
+			isa = PBXGroup;
+			children = (
+				6A47A22518BD64B800B9EA92 /* AppDelegate.h */,
+				6A47A22618BD64B800B9EA92 /* AppDelegate.m */,
+				6AD1801D18C45EC700F7EEC8 /* BlackjackModel.h */,
+				6AD1801E18C45EC700F7EEC8 /* BlackjackModel.m */,
+				6AD1801418C454B600F7EEC8 /* Card.h */,
+				6AD1801518C454B600F7EEC8 /* Card.m */,
+				6AD7943718C514500023DE45 /* Cards */,
+				6AD1801718C45B1800F7EEC8 /* Deck.h */,
+				6AD1801818C45B1800F7EEC8 /* Deck.m */,
+				6AD1801A18C45DB700F7EEC8 /* Hand.h */,
+				6AD1801B18C45DB700F7EEC8 /* Hand.m */,
+				6A47A22E18BD64B800B9EA92 /* Images.xcassets */,
+				6A47A22818BD64B800B9EA92 /* Main.storyboard */,
+				6A47A21D18BD64B800B9EA92 /* Supporting Files */,
+				6A47A22B18BD64B800B9EA92 /* ViewController.h */,
+				6A47A22C18BD64B800B9EA92 /* ViewController.m */,
+			);
+			path = Blackjack;
+			sourceTree = "<group>";
+		};
+		6A47A21D18BD64B800B9EA92 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				6A47A21E18BD64B800B9EA92 /* Blackjack-Info.plist */,
+				6A47A21F18BD64B800B9EA92 /* InfoPlist.strings */,
+				6A47A22218BD64B800B9EA92 /* main.m */,
+				6A47A22418BD64B800B9EA92 /* Blackjack-Prefix.pch */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		6A47A23B18BD64B800B9EA92 /* BlackjackTests */ = {
+			isa = PBXGroup;
+			children = (
+				6A47A24118BD64B800B9EA92 /* BlackjackTests.m */,
+				6A47A23C18BD64B800B9EA92 /* Supporting Files */,
+			);
+			path = BlackjackTests;
+			sourceTree = "<group>";
+		};
+		6A47A23C18BD64B800B9EA92 /* Supporting Files */ = {
+			isa = PBXGroup;
+			children = (
+				6A47A23D18BD64B800B9EA92 /* BlackjackTests-Info.plist */,
+				6A47A23E18BD64B800B9EA92 /* InfoPlist.strings */,
+			);
+			name = "Supporting Files";
+			sourceTree = "<group>";
+		};
+		6AD7943718C514500023DE45 /* Cards */ = {
+			isa = PBXGroup;
+			children = (
+				6AD793CD18C514460023DE45 /* closed.gif */,
+				6AD793CE18C514460023DE45 /* club01.gif */,
+				6AD793CF18C514460023DE45 /* club02.gif */,
+				6AD793D018C514460023DE45 /* club03.gif */,
+				6AD793D118C514460023DE45 /* club04.gif */,
+				6AD793D218C514460023DE45 /* club05.gif */,
+				6AD793D318C514460023DE45 /* club06.gif */,
+				6AD793D418C514460023DE45 /* club07.gif */,
+				6AD793D518C514460023DE45 /* club08.gif */,
+				6AD793D618C514460023DE45 /* club09.gif */,
+				6AD793D718C514460023DE45 /* club10.gif */,
+				6AD793D818C514460023DE45 /* club11.gif */,
+				6AD793D918C514460023DE45 /* club12.gif */,
+				6AD793DA18C514460023DE45 /* club13.gif */,
+				6AD793DB18C514460023DE45 /* diamond01.gif */,
+				6AD793DC18C514460023DE45 /* diamond02.gif */,
+				6AD793DD18C514460023DE45 /* diamond03.gif */,
+				6AD793DE18C514460023DE45 /* diamond04.gif */,
+				6AD793DF18C514460023DE45 /* diamond05.gif */,
+				6AD793E018C514460023DE45 /* diamond06.gif */,
+				6AD793E118C514460023DE45 /* diamond07.gif */,
+				6AD793E218C514460023DE45 /* diamond08.gif */,
+				6AD793E318C514460023DE45 /* diamond09.gif */,
+				6AD793E418C514460023DE45 /* diamond10.gif */,
+				6AD793E518C514460023DE45 /* diamond11.gif */,
+				6AD793E618C514460023DE45 /* diamond12.gif */,
+				6AD793E718C514460023DE45 /* diamond13.gif */,
+				6AD793E818C514460023DE45 /* heart01.gif */,
+				6AD793E918C514460023DE45 /* heart02.gif */,
+				6AD793EA18C514460023DE45 /* heart03.gif */,
+				6AD793EB18C514460023DE45 /* heart04.gif */,
+				6AD793EC18C514460023DE45 /* heart05.gif */,
+				6AD793ED18C514460023DE45 /* heart06.gif */,
+				6AD793EE18C514460023DE45 /* heart07.gif */,
+				6AD793EF18C514460023DE45 /* heart08.gif */,
+				6AD793F018C514460023DE45 /* heart09.gif */,
+				6AD793F118C514460023DE45 /* heart10.gif */,
+				6AD793F218C514460023DE45 /* heart11.gif */,
+				6AD793F318C514460023DE45 /* heart12.gif */,
+				6AD793F418C514460023DE45 /* heart13.gif */,
+				6AD793F518C514460023DE45 /* spade01.gif */,
+				6AD793F618C514460023DE45 /* spade02.gif */,
+				6AD793F718C514460023DE45 /* spade03.gif */,
+				6AD793F818C514460023DE45 /* spade04.gif */,
+				6AD793F918C514460023DE45 /* spade05.gif */,
+				6AD793FA18C514460023DE45 /* spade06.gif */,
+				6AD793FB18C514460023DE45 /* spade07.gif */,
+				6AD793FC18C514460023DE45 /* spade08.gif */,
+				6AD793FD18C514460023DE45 /* spade09.gif */,
+				6AD793FE18C514460023DE45 /* spade10.gif */,
+				6AD793FF18C514460023DE45 /* spade11.gif */,
+				6AD7940018C514460023DE45 /* spade12.gif */,
+				6AD7940118C514460023DE45 /* spade13.gif */,
+			);
+			name = Cards;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		6A47A21218BD64B800B9EA92 /* Blackjack */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A47A24518BD64B800B9EA92 /* Build configuration list for PBXNativeTarget "Blackjack" */;
+			buildPhases = (
+				6A47A20F18BD64B800B9EA92 /* Sources */,
+				6A47A21018BD64B800B9EA92 /* Frameworks */,
+				6A47A21118BD64B800B9EA92 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Blackjack;
+			productName = Blackjack;
+			productReference = 6A47A21318BD64B800B9EA92 /* Blackjack.app */;
+			productType = "com.apple.product-type.application";
+		};
+		6A47A23318BD64B800B9EA92 /* BlackjackTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A47A24818BD64B800B9EA92 /* Build configuration list for PBXNativeTarget "BlackjackTests" */;
+			buildPhases = (
+				6A47A23018BD64B800B9EA92 /* Sources */,
+				6A47A23118BD64B800B9EA92 /* Frameworks */,
+				6A47A23218BD64B800B9EA92 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				6A47A23A18BD64B800B9EA92 /* PBXTargetDependency */,
+			);
+			name = BlackjackTests;
+			productName = BlackjackTests;
+			productReference = 6A47A23418BD64B800B9EA92 /* BlackjackTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6A47A20B18BD64B800B9EA92 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 0500;
+				ORGANIZATIONNAME = "Isaac Mbira";
+				TargetAttributes = {
+					6A47A21218BD64B800B9EA92 = {
+						DevelopmentTeam = 6QN349HHUB;
+					};
+					6A47A23318BD64B800B9EA92 = {
+						TestTargetID = 6A47A21218BD64B800B9EA92;
+					};
+				};
+			};
+			buildConfigurationList = 6A47A20E18BD64B800B9EA92 /* Build configuration list for PBXProject "Blackjack" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = English;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 6A47A20A18BD64B800B9EA92;
+			productRefGroup = 6A47A21418BD64B800B9EA92 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				6A47A21218BD64B800B9EA92 /* Blackjack */,
+				6A47A23318BD64B800B9EA92 /* BlackjackTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A47A21118BD64B800B9EA92 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6AD7941518C514460023DE45 /* diamond06.gif in Resources */,
+				6AD7940618C514460023DE45 /* club04.gif in Resources */,
+				6AD7941718C514460023DE45 /* diamond08.gif in Resources */,
+				6AD7940218C514460023DE45 /* closed.gif in Resources */,
+				6A47A22F18BD64B800B9EA92 /* Images.xcassets in Resources */,
+				6AD7943218C514460023DE45 /* spade09.gif in Resources */,
+				6AD7942F18C514460023DE45 /* spade06.gif in Resources */,
+				6AD7941E18C514460023DE45 /* heart02.gif in Resources */,
+				6AD7942818C514460023DE45 /* heart12.gif in Resources */,
+				6AD7941618C514460023DE45 /* diamond07.gif in Resources */,
+				6AD7940D18C514460023DE45 /* club11.gif in Resources */,
+				6AD7941C18C514460023DE45 /* diamond13.gif in Resources */,
+				6AD7942218C514460023DE45 /* heart06.gif in Resources */,
+				6AD7940F18C514460023DE45 /* club13.gif in Resources */,
+				6AD7943518C514460023DE45 /* spade12.gif in Resources */,
+				6AD7940B18C514460023DE45 /* club09.gif in Resources */,
+				6AD7942A18C514460023DE45 /* spade01.gif in Resources */,
+				6AD7942618C514460023DE45 /* heart10.gif in Resources */,
+				6AD7942D18C514460023DE45 /* spade04.gif in Resources */,
+				6AD7941418C514460023DE45 /* diamond05.gif in Resources */,
+				6AD7942418C514460023DE45 /* heart08.gif in Resources */,
+				6A47A22118BD64B800B9EA92 /* InfoPlist.strings in Resources */,
+				6AD7943318C514460023DE45 /* spade10.gif in Resources */,
+				6AD7941318C514460023DE45 /* diamond04.gif in Resources */,
+				6AD7942118C514460023DE45 /* heart05.gif in Resources */,
+				6AD7943418C514460023DE45 /* spade11.gif in Resources */,
+				6AD7941B18C514460023DE45 /* diamond12.gif in Resources */,
+				6AD7940A18C514460023DE45 /* club08.gif in Resources */,
+				6AD7942918C514460023DE45 /* heart13.gif in Resources */,
+				6AD7940E18C514460023DE45 /* club12.gif in Resources */,
+				6AD7941818C514460023DE45 /* diamond09.gif in Resources */,
+				6AD7941A18C514460023DE45 /* diamond11.gif in Resources */,
+				6AD7943618C514460023DE45 /* spade13.gif in Resources */,
+				6AD7941D18C514460023DE45 /* heart01.gif in Resources */,
+				6AD7940318C514460023DE45 /* club01.gif in Resources */,
+				6AD7943118C514460023DE45 /* spade08.gif in Resources */,
+				6AD7942518C514460023DE45 /* heart09.gif in Resources */,
+				6AD7941018C514460023DE45 /* diamond01.gif in Resources */,
+				6AD7940918C514460023DE45 /* club07.gif in Resources */,
+				6AD7941218C514460023DE45 /* diamond03.gif in Resources */,
+				6AD7942E18C514460023DE45 /* spade05.gif in Resources */,
+				6AD7940418C514460023DE45 /* club02.gif in Resources */,
+				6AD7941118C514460023DE45 /* diamond02.gif in Resources */,
+				6A47A22A18BD64B800B9EA92 /* Main.storyboard in Resources */,
+				6AD7941F18C514460023DE45 /* heart03.gif in Resources */,
+				6AD7942B18C514460023DE45 /* spade02.gif in Resources */,
+				6AD7940718C514460023DE45 /* club05.gif in Resources */,
+				6AD7943018C514460023DE45 /* spade07.gif in Resources */,
+				6AD7940C18C514460023DE45 /* club10.gif in Resources */,
+				6AD7942718C514460023DE45 /* heart11.gif in Resources */,
+				6AD7942318C514460023DE45 /* heart07.gif in Resources */,
+				6AD7940818C514460023DE45 /* club06.gif in Resources */,
+				6AD7942018C514460023DE45 /* heart04.gif in Resources */,
+				6AD7941918C514460023DE45 /* diamond10.gif in Resources */,
+				6AD7940518C514460023DE45 /* club03.gif in Resources */,
+				6AD7942C18C514460023DE45 /* spade03.gif in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A47A23218BD64B800B9EA92 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A47A24018BD64B800B9EA92 /* InfoPlist.strings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		6A47A20F18BD64B800B9EA92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6AD1801F18C45EC700F7EEC8 /* BlackjackModel.m in Sources */,
+				6AD1801C18C45DB700F7EEC8 /* Hand.m in Sources */,
+				6AD1801918C45B1800F7EEC8 /* Deck.m in Sources */,
+				6A47A22D18BD64B800B9EA92 /* ViewController.m in Sources */,
+				6A47A22718BD64B800B9EA92 /* AppDelegate.m in Sources */,
+				6A47A22318BD64B800B9EA92 /* main.m in Sources */,
+				6AD1801618C454B600F7EEC8 /* Card.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6A47A23018BD64B800B9EA92 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6A47A24218BD64B800B9EA92 /* BlackjackTests.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		6A47A23A18BD64B800B9EA92 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 6A47A21218BD64B800B9EA92 /* Blackjack */;
+			targetProxy = 6A47A23918BD64B800B9EA92 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		6A47A21F18BD64B800B9EA92 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6A47A22018BD64B800B9EA92 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+		6A47A22818BD64B800B9EA92 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6A47A22918BD64B800B9EA92 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		6A47A23E18BD64B800B9EA92 /* InfoPlist.strings */ = {
+			isa = PBXVariantGroup;
+			children = (
+				6A47A23F18BD64B800B9EA92 /* en */,
+			);
+			name = InfoPlist.strings;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		6A47A24318BD64B800B9EA92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD_INCLUDING_64_BIT)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+			};
+			name = Debug;
+		};
+		6A47A24418BD64B800B9EA92 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ARCHS = "$(ARCHS_STANDARD_INCLUDING_64_BIT)";
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++0x";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 7.0;
+				SDKROOT = iphoneos;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		6A47A24618BD64B800B9EA92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Blackjack/Blackjack-Prefix.pch";
+				INFOPLIST_FILE = "Blackjack/Blackjack-Info.plist";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				WRAPPER_EXTENSION = app;
+			};
+			name = Debug;
+		};
+		6A47A24718BD64B800B9EA92 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_LAUNCHIMAGE_NAME = LaunchImage;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Blackjack/Blackjack-Prefix.pch";
+				INFOPLIST_FILE = "Blackjack/Blackjack-Info.plist";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE = "";
+				WRAPPER_EXTENSION = app;
+			};
+			name = Release;
+		};
+		6A47A24918BD64B800B9EA92 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_INCLUDING_64_BIT)";
+				BUNDLE_LOADER = "$(BUILT_PRODUCTS_DIR)/Blackjack.app/Blackjack";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(inherited)",
+					"$(DEVELOPER_FRAMEWORKS_DIR)",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Blackjack/Blackjack-Prefix.pch";
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				INFOPLIST_FILE = "BlackjackTests/BlackjackTests-Info.plist";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUNDLE_LOADER)";
+				WRAPPER_EXTENSION = xctest;
+			};
+			name = Debug;
+		};
+		6A47A24A18BD64B800B9EA92 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ARCHS = "$(ARCHS_STANDARD_INCLUDING_64_BIT)";
+				BUNDLE_LOADER = "$(BUILT_PRODUCTS_DIR)/Blackjack.app/Blackjack";
+				FRAMEWORK_SEARCH_PATHS = (
+					"$(SDKROOT)/Developer/Library/Frameworks",
+					"$(inherited)",
+					"$(DEVELOPER_FRAMEWORKS_DIR)",
+				);
+				GCC_PRECOMPILE_PREFIX_HEADER = YES;
+				GCC_PREFIX_HEADER = "Blackjack/Blackjack-Prefix.pch";
+				INFOPLIST_FILE = "BlackjackTests/BlackjackTests-Info.plist";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUNDLE_LOADER)";
+				WRAPPER_EXTENSION = xctest;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		6A47A20E18BD64B800B9EA92 /* Build configuration list for PBXProject "Blackjack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A47A24318BD64B800B9EA92 /* Debug */,
+				6A47A24418BD64B800B9EA92 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A47A24518BD64B800B9EA92 /* Build configuration list for PBXNativeTarget "Blackjack" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A47A24618BD64B800B9EA92 /* Debug */,
+				6A47A24718BD64B800B9EA92 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A47A24818BD64B800B9EA92 /* Build configuration list for PBXNativeTarget "BlackjackTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A47A24918BD64B800B9EA92 /* Debug */,
+				6A47A24A18BD64B800B9EA92 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6A47A20B18BD64B800B9EA92 /* Project object */;
+}
